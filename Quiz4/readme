@@ -1,1 +1,6 @@
 Data and plot corresponding to the quiz 4 of the water and no water molecule folding
+In the case of the folding in presence of water, the folding is slowed down, and it also presents a point where folding does not seem to be favored for some frames. It also does not seem to reach a point of folding as consistent as the case without water. This is probably due to, as we saw in class, the fact that hydrogen bonds are formed with the neighboring water. This makes unfolding more favorable, and also folding is screened.
+
+
+
+In the case of the folding without presence of water, there is a tendency to always decrease bond length up until reaching a steady state. There are also less instances of bond length increasing as greatly as in the case of in the presence of water.
