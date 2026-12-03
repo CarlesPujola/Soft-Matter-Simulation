@@ -1,1 +1,3 @@
-dsfg
+By comparing the resulting histogram of the dihedral vs the angle, we can see a clear difference:
+
+It is the fact that the angle's histogram follows a gaussian-like distribution, centered at 113,85º. In the case of the dihedral, the distribution is very different, with 3 differentiated peaks along the distribution, and the median sits at -2,52.
